@@ -97,7 +97,7 @@ export default function App() {
               </div>
               
               <div className="flex-1 text-center md:text-left">
-                <h2 className="text-5xl font-display font-black text-indigo-900 mb-2">Navneet Kumar</h2>
+                <h2 className="text-5xl font-display font-black text-indigo-900 mb-2">Diksha Kumari Sah</h2>
                 <div className="flex items-center justify-center md:justify-start gap-2 text-indigo-600 font-semibold mb-6">
                   <MapPin size={18} />
                   <span>Bengaluru, India</span>
