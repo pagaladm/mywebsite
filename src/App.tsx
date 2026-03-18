@@ -218,7 +218,7 @@ export default function App() {
                 </div>
                 <div className="overflow-hidden">
                   <p className="text-xs text-gray-500 uppercase font-bold">Email</p>
-                  <p className="font-bold truncate">diksha@sigmoid.com</p>
+                  <p className="font-bold truncate">diksha@gmail.com</p>
                 </div>
               </a>
               <a href="#" className="flex items-center gap-4 p-3 rounded-2xl hover:bg-indigo-50 transition-colors group">
